@@ -8,7 +8,7 @@ const Selection = ({applyColor,nextBackground}) => {
         <div
             className="fix-box"
             style={{background : selectionStyle}}
-            onClick={()=>applyColor(updateSelectionStyle(nextBackground))}
+            onClick={()=>applyColor(updateSelectionStyle)}
         ></div>
     )
 }
